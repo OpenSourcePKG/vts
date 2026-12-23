@@ -20,9 +20,6 @@ export default defineConfig([
       '@stylistic': stylistic,
       'js': js
     },
-    rules: {
-      // TODO: maybe omit this rule and try to fix all problems
-      '@typescript-eslint/no-explicit-any': 'off'
-    }
+    rules: {}
   }
 ]);

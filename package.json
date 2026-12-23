@@ -6,13 +6,13 @@
   "description": " A data validator fully written in Typescript.",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^5.10.0",
-    "@types/node": "^26.6.11",
-    "eslint": "^10.16.0",
+    "@stylistic/eslint-plugin": "^6.1.0",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
     "pkg-eslint-config": "github:OpenSourcePKG/pkg-eslint-config",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.77.0"
   },
   "directories": {
     "test": "tests"
