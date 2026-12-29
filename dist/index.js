@@ -18,3 +18,4 @@ export { StringSchema } from './schemas/stringSchema.js';
 export { UndefinedSchema } from './schemas/undefinedSchema.js';
 export { UnknownSchema } from './schemas/unknownSchema.js';
 export { Vts } from './vts.js';
+export { CompiledSchema, SchemaCompiler } from './compiler/index.js';

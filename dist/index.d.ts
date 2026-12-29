@@ -18,3 +18,4 @@ export { StringSchema, StringSchemaDescription, StringSchemaOptions } from './sc
 export { UndefinedSchema, UndefinedSchemaDescription } from './schemas/undefinedSchema.js';
 export { UnknownSchema, UnknownSchemaDescription } from './schemas/unknownSchema.js';
 export { Vts, AbstractClass, FunctionOfAnyType, RecordOf } from './vts.js';
+export { CompiledSchema, CompiledSchemaArrayMode, CompiledSchemaCheck, SchemaCompiler, SchemaCompilerOptions } from './compiler/index.js';
